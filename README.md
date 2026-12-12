@@ -1,3 +1,3 @@
 # SK_project
 First git repository
-Author - Sajeed Khan
+Author - Sajeed Khan Pathan SKP
